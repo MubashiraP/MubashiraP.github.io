@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c4a1ff'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23140a26'%3EMP%3C/text%3E%3C/svg%3E">
+<title>Mubashira P | Python Developer</title>
+<meta name="description" content="Mubashira P - Python Developer. Building web applications with Python and Django.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0714;--surface:rgba(255,255,255,.07);--line:rgba(255,255,255,.18);--text:#fbf8ff;--muted:#cdc3e2;--acc:#c4a1ff;--acc2:#ffb27a;--on:#140a26;--glow:rgba(196,161,255,.15);--r:24px;--font:'Poppins',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none;z-index:0}
+.b1{width:520px;height:520px;background:#7c3aed;left:-140px;top:40px}
+.b2{width:460px;height:460px;background:#f97316;right:-120px;top:45%}
+.b3{width:520px;height:520px;background:#06b6d4;left:30%;bottom:-200px}
+main,header,footer{position:relative;z-index:1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;transition:.3s}
+.nav.solid{background:rgba(10,7,20,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-weight:700;font-size:22px}.logo b{color:var(--acc)}
+.links{display:flex;gap:28px;color:var(--muted);font-size:15px}
+.links a:hover,.links a.on{color:var(--text)}
+.cta{background:var(--acc);color:var(--on);padding:10px 22px;border-radius:99px;font-weight:600;font-size:14px}
+.burger{display:none;background:none;border:0;color:var(--text);font-size:26px;cursor:pointer}
+
+/* hero */
+.hero{padding:90px 0 60px}
+.kick{color:var(--acc2);font-weight:600;font-size:15px;letter-spacing:.5px;margin-bottom:14px}
+h1{font-size:clamp(44px,8vw,78px);line-height:1.05;letter-spacing:-2.5px;font-weight:600}
+h1 em{font-style:normal;color:var(--acc)}
+.role{font-size:clamp(20px,3vw,28px);font-weight:500;color:var(--acc2);margin:14px 0 0}
+.lead{color:var(--muted);font-size:19px;max-width:640px;margin:22px 0 30px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.b-main{background:var(--acc);color:var(--on);padding:14px 28px;border-radius:99px;font-weight:600}
+.b-line{border:1px solid var(--line);padding:14px 28px;border-radius:99px;font-weight:500;background:var(--surface);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+
+/* glass */
+.fact,.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.fact{padding:20px 22px}
+.fact b{display:block;font-size:22px;font-weight:600}
+.fact span{color:var(--muted);font-size:14px}
+.card{padding:26px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(196,161,255,.5)}
+.card h4{font-size:19px;font-weight:600;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.card.f{grid-column:span 2;background:linear-gradient(135deg,var(--glow),transparent 70%),var(--surface)}
+.chip{display:inline-block;background:var(--acc);color:var(--on);font-size:12px;font-weight:600;padding:3px 12px;border-radius:99px;margin-bottom:12px}
+.tag{display:inline-block;border:1px solid var(--line);padding:3px 12px;border-radius:99px;font-size:12px;color:var(--muted);margin:14px 8px 0 0}
+.when{color:var(--acc2);font-size:14px;font-weight:600;display:block;margin-bottom:6px}
+
+/* sections */
+.sec{padding:70px 0;border-top:1px solid var(--line)}
+.eb{color:var(--acc);font-size:13px;letter-spacing:2px;font-weight:600;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-1px;font-weight:600;margin-bottom:30px}
+.grid2,.grid3{display:grid;gap:16px}
+.grid2{grid-template-columns:repeat(2,1fr)}
+.grid3{grid-template-columns:repeat(3,1fr)}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+.para{color:var(--muted);font-size:18px}.para b{color:var(--text)}
+.job h4{font-size:22px;font-weight:600}
+.job li{position:relative;padding-left:22px;margin-bottom:10px;color:var(--muted)}
+.job li:before{content:'';position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:2px;background:var(--acc)}
+.pill{display:inline-block;background:var(--surface);border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-size:13px;margin:0 8px 8px 0}
+.card p a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+
+/* contact */
+.ctab{text-align:center;padding:90px 0}
+.ctab .card{padding:56px 28px;border-radius:32px}
+.ctab h2{margin-bottom:12px}
+.ctab p{color:var(--muted);max-width:520px;margin:0 auto 26px}
+.mail{display:inline-block;font-size:clamp(18px,3vw,26px);font-weight:600;color:var(--acc);overflow-wrap:anywhere}
+.social{display:flex;gap:14px;justify-content:center;margin-top:24px;flex-wrap:wrap}
+footer{padding:28px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media(max-width:960px){
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .two{grid-template-columns:1fr;gap:24px}
+}
+@media(max-width:760px){
+  .burger{display:block}
+  .nav .cta{display:none}
+  .links{position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:rgba(10,7,20,.95);backdrop-filter:blur(16px);padding:8px 28px 16px;display:none;border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .links a{padding:12px 0}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .card.f{grid-column:auto}
+  .hero{padding-top:56px}
+}
+
+/* hero art */
+.hero{position:relative}
+.art{position:absolute;right:28px;top:175px;width:360px;display:none;animation:float 6s ease-in-out infinite}
+.art .win{background:rgba(20,10,38,.7);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(18px);box-shadow:0 30px 70px rgba(124,58,237,.35);overflow:hidden}
+.art .top{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.art .top i{width:10px;height:10px;border-radius:50%;background:#ff7a7a}
+.art .top i:nth-child(2){background:var(--acc2)}.art .top i:nth-child(3){background:#6ee7b7}
+.art pre{padding:18px 20px;font:13px/2 ui-monospace,Menlo,Consolas,monospace;color:var(--muted)}
+.art pre span{display:block;width:0;overflow:hidden;white-space:pre;animation:type .8s steps(28) forwards;animation-delay:calc(var(--n)*.6s)}
+.art em{font-style:normal;color:var(--acc)}.art s{text-decoration:none;color:var(--acc2)}
+.art b{position:absolute;font-size:13px;font-weight:600;padding:6px 14px;border-radius:99px;background:var(--acc);color:var(--on);box-shadow:0 10px 24px rgba(0,0,0,.4);animation:float 4s ease-in-out infinite}
+.art b:nth-of-type(1){top:-16px;right:-6px}
+.art b:nth-of-type(2){bottom:40px;left:-34px;background:var(--acc2);animation-delay:1s}
+.art b:nth-of-type(3){bottom:-16px;right:36px;background:#6ee7b7;animation-delay:2s}
+@keyframes float{50%{translate:0 -12px}}
+@keyframes type{to{width:100%}}
+@media(min-width:1040px){.art{display:block}}
+@media(prefers-reduced-motion:reduce){.art,.art b{animation:none}.art pre span{animation:none;width:100%}}
+
+/* contact */
+.ctab .card.talk{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;text-align:left;padding:48px;background:linear-gradient(135deg,rgba(124,58,237,.22),transparent 60%),var(--surface)}
+.ctab .card.talk:hover{transform:none}
+.talk h2{font-size:clamp(32px,4.5vw,50px)}
+.talk h2 em{font-style:normal;color:var(--acc)}
+.ctab .talk p{margin:0}
+.talk .social{justify-content:flex-start;margin-top:28px}
+.talk>div{min-width:0}
+.ways{display:grid;gap:14px}
+.way{display:flex;align-items:center;gap:16px;padding:16px 20px;border:1px solid var(--line);border-radius:18px;background:rgba(10,7,20,.5);transition:translate .25s,border-color .25s}
+a.way:hover{translate:6px 0;border-color:var(--acc)}
+.way>span{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:14px;background:var(--glow);font-size:20px}
+.way div{min-width:0;flex:1}
+.way small{display:block;color:var(--muted);font-size:12px}
+.way strong{display:block;font-weight:500;font-size:15px;overflow-wrap:anywhere}
+.way i{font-style:normal;color:var(--acc)}
+@media(max-width:860px){.ctab .card.talk{grid-template-columns:minmax(0,1fr);padding:28px}}
+
+/* icon buttons */
+.ib{width:52px;height:52px;padding:0;display:grid;place-items:center;transition:translate .25s,border-color .25s,color .25s}
+.ib:hover{translate:0 -4px;border-color:var(--acc);color:var(--acc)}
+.ib svg{width:22px;height:22px;fill:currentColor}
+.ib text{fill:#140a26}
+#projects .card .ib{width:44px;height:44px;text-decoration:none;color:var(--text)}
+#projects .card .ib:hover{color:var(--acc)}
+#projects .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px;min-height:40px}
+#projects .row .tag{margin:0}
+#projects .card .row .ib{width:40px;height:40px;margin-left:auto}
+#projects .row .ib svg{width:20px;height:20px}
+
+/* about */
+.intro{max-width:880px;margin-bottom:30px}
+.minis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.minis li{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);min-width:0;transition:translate .25s,border-color .25s}
+.minis li:hover{translate:0 -4px;border-color:rgba(196,161,255,.6)}
+.minis span{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:12px;background:var(--glow);font-size:20px}
+.minis h4{font-size:15px;font-weight:600;line-height:1.3}
+.minis p{color:var(--muted);font-size:12.5px;line-height:1.45}
+@media(max-width:960px){.minis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.minis{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo">MP<b>.</b></a>
+    <nav class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#build">What I build</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+    </nav>
+    <a href="#contact" class="cta">Contact me</a>
+    <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="art" aria-hidden="true">
+      <div class="win"><div class="top"><i></i><i></i><i></i></div><pre><span style="--n:0"><em>class</em> Developer:</span><span style="--n:1">    name = <s>"Mubashira"</s></span><span style="--n:2">    role = <s>"Python Developer"</s></span><span style="--n:3">    <em>def</em> build(self):</span><span style="--n:4">        <em>return</em> <s>"Horilla CRM"</s></span></pre></div>
+      <b>Python</b><b>Django</b><b>HTMX</b>
+    </div>
+    <p class="kick">Hello, I'm</p>
+    <h1>Mubashira <em>P</em></h1>
+    <h2 class="role" style="margin-bottom:0;letter-spacing:0">Python Developer</h2>
+    <p class="lead">I build web applications with Python and Django, and work on Horilla, an open-source HRMS and CRM.</p>
+    <div class="btns">
+      <a href="https://www.linkedin.com/in/mubashira-p-84406729a/" class="b-line ib" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.1c.6-1 1.9-1.9 3.7-1.9 4 0 4.7 2.5 4.7 5.9V21h-4v-5c0-1.3 0-2.9-1.9-2.9s-2.2 1.4-2.2 2.8V21h-4.2z"/></svg></a>
+      <a href="https://github.com/MubashiraP" class="b-line ib" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.52.1.72-.23.72-.5v-1.96c-2.92.64-3.54-1.24-3.54-1.24-.48-1.21-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.61 1.08 1.61 1.08.94 1.61 2.46 1.14 3.06.87.1-.68.37-1.14.67-1.4-2.33-.27-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.34.1-2.79 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.58 1.45.22 2.52.11 2.79.67.74 1.08 1.67 1.08 2.82 0 4.03-2.45 4.92-4.79 5.18.38.33.71.97.71 1.95v2.89c0 .28.19.61.72.5A10.5 10.5 0 0 0 12 1.5z"/></svg></a>
+    </div>
+  </section>
+
+  <section id="about" class="sec wrap reveal">
+    <p class="eb">About</p>
+    <h2>A little about me</h2>
+    <p class="para intro">I'm <b>Mubashira P</b>, a Python Developer at Cybrosys Technologies. I work with Django on Horilla and enjoy building features from the database to the screen. My day to day is Horilla CRM and HR: shaping models, writing views, and keeping screens quick and simple with HTMX. I hold an MSc and a BSc in Computer Science from Calicut University.</p>
+    <ul class="minis">
+      <li><span aria-hidden="true">⚙️</span><div><h4>Backend</h4><p>Python and Django</p></div></li>
+      <li><span aria-hidden="true">🔗</span><div><h4>Integrations</h4><p>REST APIs and webhooks</p></div></li>
+      <li><span aria-hidden="true">🧪</span><div><h4>Testing</h4><p>Django tests and Postman</p></div></li>
+      <li><span aria-hidden="true">🚀</span><div><h4>Working on</h4><p>Horilla CRM</p></div></li>
+    </ul>
+  </section>
+
+  <section id="build" class="sec wrap reveal">
+    <p class="eb">What I build</p>
+    <h2>Things I work on</h2>
+    <div class="grid3">
+      <div class="card f"><span class="chip">Featured</span><h4>Horilla CRM</h4><p>Leads, accounts, contacts, opportunities, campaigns, forecasting and dashboards in an open-source Django CRM that helps teams manage their sales work.</p></div>
+      <div class="card"><h4>Django app design</h4><p>Focused apps with shared templates and views.</p></div>
+      <div class="card"><h4>Safe migrations</h4><p>Changing models while keeping existing records intact.</p></div>
+      <div class="card"><h4>Translation</h4><p>Multiple languages, right-to-left layouts and locale-aware dates.</p></div>
+      <div class="card"><h4>API testing</h4><p>Postman collections and Burp Suite checks for sign-in and access control.</p></div>
+    </div>
+  </section>
+
+  <section id="experience" class="sec wrap reveal">
+    <p class="eb">Experience</p>
+    <h2>Where I've worked</h2>
+    <div class="card job">
+      <span class="when">March 2023 &ndash; Present</span>
+      <h4>Python Developer</h4>
+      <p style="margin-bottom:16px">Cybrosys Technologies</p>
+      <ul>
+        <li>Developed and maintained web applications using Python/Django.</li>
+        <li>Worked on Horilla CRM, covering leads, accounts, contacts and opportunities.</li>
+        <li>Built sales pipeline features with customizable stages, forecasting and big deal alerts.</li>
+        <li>Worked on campaign management, lead source tracking and campaign analytics.</li>
+        <li>Developed activity tracking for calls, meetings, emails and tasks, with calendar and timeline views.</li>
+        <li>Built dashboards and reports with CSV and Excel export.</li>
+        <li>Worked on role-based permissions, REST APIs and webhooks for key events.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="sec wrap reveal">
+    <p class="eb">Projects</p>
+    <h2>Selected work</h2>
+    <div class="grid3">
+      <div class="card"><h4>Horilla CRM</h4><p>Open-source Django CRM for managing leads, sales pipeline and reports.</p><div class="row"><span class="tag">Django</span><span class="tag">HTMX</span><a href="https://github.com/horilla/horilla-crm" class="b-line ib" aria-label="Horilla CRM on GitHub" title="View on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.52.1.72-.23.72-.5v-1.96c-2.92.64-3.54-1.24-3.54-1.24-.48-1.21-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.61 1.08 1.61 1.08.94 1.61 2.46 1.14 3.06.87.1-.68.37-1.14.67-1.4-2.33-.27-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.34.1-2.79 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.58 1.45.22 2.52.11 2.79.67.74 1.08 1.67 1.08 2.82 0 4.03-2.45 4.92-4.79 5.18.38.33.71.97.71 1.95v2.89c0 .28.19.61.72.5A10.5 10.5 0 0 0 12 1.5z"/></svg></a></div></div>
+      <div class="card"><h4>Horilla HR</h4><p>Worked on class-based views for list, detail and form pages.</p><div class="row"><span class="tag">Django</span><span class="tag">CBV</span><a href="https://github.com/horilla/horilla-hr" class="b-line ib" aria-label="Horilla HR on GitHub" title="View on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.52.1.72-.23.72-.5v-1.96c-2.92.64-3.54-1.24-3.54-1.24-.48-1.21-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.61 1.08 1.61 1.08.94 1.61 2.46 1.14 3.06.87.1-.68.37-1.14.67-1.4-2.33-.27-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.34.1-2.79 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.58 1.45.22 2.52.11 2.79.67.74 1.08 1.67 1.08 2.82 0 4.03-2.45 4.92-4.79 5.18.38.33.71.97.71 1.95v2.89c0 .28.19.61.72.5A10.5 10.5 0 0 0 12 1.5z"/></svg></a></div></div>
+      <div class="card"><h4>Chef Food</h4><p>Restaurant website with menu details, table reservation and contact page.</p><div class="row"><span class="tag">Python</span><a href="https://github.com/MubashiraP/chef_food" class="b-line ib" aria-label="Chef Food on GitHub" title="View on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.52.1.72-.23.72-.5v-1.96c-2.92.64-3.54-1.24-3.54-1.24-.48-1.21-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.61 1.08 1.61 1.08.94 1.61 2.46 1.14 3.06.87.1-.68.37-1.14.67-1.4-2.33-.27-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.34.1-2.79 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.58 1.45.22 2.52.11 2.79.67.74 1.08 1.67 1.08 2.82 0 4.03-2.45 4.92-4.79 5.18.38.33.71.97.71 1.95v2.89c0 .28.19.61.72.5A10.5 10.5 0 0 0 12 1.5z"/></svg></a></div></div>
+      <div class="card"><h4>Hospital Administration</h4><p>Find information about a hospital and book an appointment.</p><div class="row"><span class="tag">HTML</span><a href="https://github.com/MubashiraP/hospital_administration" class="b-line ib" aria-label="Hospital Administration on GitHub" title="View on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.52.1.72-.23.72-.5v-1.96c-2.92.64-3.54-1.24-3.54-1.24-.48-1.21-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.61 1.08 1.61 1.08.94 1.61 2.46 1.14 3.06.87.1-.68.37-1.14.67-1.4-2.33-.27-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.34.1-2.79 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.58 1.45.22 2.52.11 2.79.67.74 1.08 1.67 1.08 2.82 0 4.03-2.45 4.92-4.79 5.18.38.33.71.97.71 1.95v2.89c0 .28.19.61.72.5A10.5 10.5 0 0 0 12 1.5z"/></svg></a></div></div>
+      <div class="card"><h4>Hostel Management System</h4><p>A system to manage a Calicut University hostel.</p><div class="row"><span class="tag">Academic</span><span class="tag">HTML</span></div></div>
+    </div>
+  </section>
+
+  <section id="skills" class="sec wrap reveal">
+    <p class="eb">Skills</p>
+    <h2>Tools I use</h2>
+    <div class="grid2">
+      <div class="card"><h4>Backend</h4><span class="pill">Python</span><span class="pill">Django</span><span class="pill">Django REST Framework</span><span class="pill">Celery</span></div>
+      <div class="card"><h4>Frontend</h4><span class="pill">HTML</span><span class="pill">JavaScript</span><span class="pill">HTMX</span><span class="pill">Tailwind CSS</span></div>
+      <div class="card"><h4>Data</h4><span class="pill">PostgreSQL</span><span class="pill">MySQL</span><span class="pill">Redis</span></div>
+      <div class="card"><h4>Tools &amp; Ops</h4><span class="pill">Postman</span><span class="pill">Burp Suite</span><span class="pill">Docker</span><span class="pill">Nginx</span><span class="pill">Windows Server</span></div>
+    </div>
+  </section>
+
+  <section id="education" class="sec wrap reveal">
+    <p class="eb">Education</p>
+    <h2>Background</h2>
+    <div class="grid3">
+      <div class="card"><span class="when">2021 &ndash; 2023</span><h4>MSc Computer Science</h4><p>Calicut University. CGPA 8.7, Grade O.</p></div>
+      <div class="card"><span class="when">2017 &ndash; 2021</span><h4>BSc Computer Science</h4><p>Calicut University. 78%.</p></div>
+      <div class="card"><span class="when">Higher Secondary</span><h4>Computer Science</h4><p>Govt. Vocational Higher Secondary School, Chelari.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="ctab wrap reveal">
+    <div class="card talk">
+      <div>
+        <p class="eb">Contact</p>
+        <h2>Let's work <em>together.</em></h2>
+        <p>Have a project or an opportunity in mind? I'd love to hear about it.</p>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/mubashira-p-84406729a/" class="b-line ib" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.1c.6-1 1.9-1.9 3.7-1.9 4 0 4.7 2.5 4.7 5.9V21h-4v-5c0-1.3 0-2.9-1.9-2.9s-2.2 1.4-2.2 2.8V21h-4.2z"/></svg></a>
+          <a href="https://github.com/MubashiraP" class="b-line ib" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.52.1.72-.23.72-.5v-1.96c-2.92.64-3.54-1.24-3.54-1.24-.48-1.21-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.61 1.08 1.61 1.08.94 1.61 2.46 1.14 3.06.87.1-.68.37-1.14.67-1.4-2.33-.27-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.34.1-2.79 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.58 1.45.22 2.52.11 2.79.67.74 1.08 1.67 1.08 2.82 0 4.03-2.45 4.92-4.79 5.18.38.33.71.97.71 1.95v2.89c0 .28.19.61.72.5A10.5 10.5 0 0 0 12 1.5z"/></svg></a>
+          <a href="https://dev.to/mubashira_mubi" class="b-line ib" aria-label="DEV.to" title="DEV.to"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><text x="12" y="15.2" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.6" font-weight="800">DEV</text></svg></a>
+        </div>
+      </div>
+      <div class="ways">
+        <a class="way" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mubashiraajnas2000@gmail.com" target="_blank" rel="noreferrer"><span aria-hidden="true">✉️</span><div><small>Email</small><strong>mubashiraajnas2000@gmail.com</strong></div><i aria-hidden="true">↗</i></a>
+        <a class="way" href="tel:+919539505441"><span aria-hidden="true">📞</span><div><small>Phone</small><strong>+91 95395 05441</strong></div><i aria-hidden="true">↗</i></a>
+        <div class="way"><span aria-hidden="true">📍</span><div><small>Location</small><strong>Malappuram, Kerala, India</strong></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>&copy; <span id="year"></span> Mubashira P</span><span>Malappuram, Kerala, India</span></div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav'),links=document.getElementById('links'),burger=document.getElementById('burger');
+  function s(){nav.classList.toggle('solid',window.scrollY>10)}
+  s();window.addEventListener('scroll',s,{passive:true});
+  burger.addEventListener('click',function(){links.classList.toggle('open')});
+  links.addEventListener('click',function(e){if(e.target.tagName==='A')links.classList.remove('open')});
+  document.getElementById('year').textContent=new Date().getFullYear();
+  var secs=document.querySelectorAll('main section[id]'),as=links.querySelectorAll('a');
+  if('IntersectionObserver' in window){
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){as.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}
+    })},{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(x){spy.observe(x)});
+    var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}})},{threshold:.1});
+    document.querySelectorAll('.reveal').forEach(function(x){rv.observe(x)});
+  }else{document.querySelectorAll('.reveal').forEach(function(x){x.classList.add('in')})}
+})();
+</script>
+</body>
+</html>

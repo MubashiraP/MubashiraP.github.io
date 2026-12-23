@@ -1,48 +1,50 @@
-# Mubashira P
+# Mubashira P | Portfolio
 
-I'm a Python Developer at Cybrosys Technologies, building web applications with Python and Django.
+Personal portfolio of **Mubashira P**, a Python developer at Cybrosys Technologies. I build web applications with Python and Django, and I work on features, permissions and validation for the open-source Horilla CRM.
 
-**Visit:** https://mubashirap.github.io
+**Live site:** https://mubashirap.github.io
 
-## Sections
+## What's on the site
 
-- About me
-- What I build
-- Experience
-- Projects
-- Skills
-- Education
-- Contact
+- **About:** who I am and the kind of work I enjoy
+- **What I build:** the Django features and CRM modules I work on
+- **Experience:** my role at Cybrosys Technologies
+- **Projects:** open-source CRM work and personal projects
+- **Skills:** the languages, frameworks and tools I use
+- **Education:** my academic background
+- **Contact:** LinkedIn, GitHub and DEV
 
 ## Built with
 
-- HTML
-- CSS
-- JavaScript
-- [Poppins](https://fonts.google.com/specimen/Poppins) from Google Fonts
-- GitHub Pages for hosting
+Plain **HTML, CSS and JavaScript**, all in one file. There is no framework and no build step.
 
-The whole site is a single `index.html` file, with no frameworks or build step.
-
-## Features
-
-- Responsive layout for desktop and mobile
 - Glass-style cards with animated hero artwork
-- Navigation that highlights the current section
-- Scroll reveal effects
-- Reduced-motion support
+- Responsive layout for desktop and mobile
+- Navigation that highlights the section you are viewing
+- Scroll reveal effects that respect `prefers-reduced-motion`
+- [Poppins](https://fonts.google.com/specimen/Poppins) from Google Fonts
+- Hosted on GitHub Pages
 
-## Run locally
+## Project structure
 
-```bash
-git clone https://github.com/MubashiraP/MubashiraP.github.io.git
-cd MubashiraP.github.io
+```
+index.html    page content, styles and scripts in one file
+README.md     this file
 ```
 
-Then open `index.html` in your browser.
+## Run it locally
 
-## Connect
+No install needed. Clone the repo and open `index.html` in a browser, or serve the folder:
 
-- [LinkedIn](https://www.linkedin.com/in/mubashira-p-84406729a/)
-- [GitHub](https://github.com/MubashiraP)
-- [DEV.to](https://dev.to/mubashira_mubi)
+```
+git clone https://github.com/MubashiraP/MubashiraP.github.io.git
+cd MubashiraP.github.io
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/mubashira-p-84406729a
+- GitHub: https://github.com/MubashiraP
+- DEV: https://dev.to/mubashira_mubi
